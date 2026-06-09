@@ -1,0 +1,14 @@
+/home/smi/homeworks/seminars/s1/bin/Debug/net8.0/s1
+/home/smi/homeworks/seminars/s1/bin/Debug/net8.0/s1.deps.json
+/home/smi/homeworks/seminars/s1/bin/Debug/net8.0/s1.runtimeconfig.json
+/home/smi/homeworks/seminars/s1/bin/Debug/net8.0/s1.dll
+/home/smi/homeworks/seminars/s1/bin/Debug/net8.0/s1.pdb
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.GeneratedMSBuildEditorConfig.editorconfig
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.AssemblyInfoInputs.cache
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.AssemblyInfo.cs
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.csproj.CoreCompileInputs.cache
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.dll
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/refint/s1.dll
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.pdb
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/s1.genruntimeconfig.cache
+/home/smi/homeworks/seminars/s1/obj/Debug/net8.0/ref/s1.dll

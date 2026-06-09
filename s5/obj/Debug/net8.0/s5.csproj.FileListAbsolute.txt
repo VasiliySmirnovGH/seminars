@@ -1,0 +1,14 @@
+/home/smi/homeworks/s5/bin/Debug/net8.0/s5
+/home/smi/homeworks/s5/bin/Debug/net8.0/s5.deps.json
+/home/smi/homeworks/s5/bin/Debug/net8.0/s5.runtimeconfig.json
+/home/smi/homeworks/s5/bin/Debug/net8.0/s5.dll
+/home/smi/homeworks/s5/bin/Debug/net8.0/s5.pdb
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.GeneratedMSBuildEditorConfig.editorconfig
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.AssemblyInfoInputs.cache
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.AssemblyInfo.cs
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.csproj.CoreCompileInputs.cache
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.dll
+/home/smi/homeworks/s5/obj/Debug/net8.0/refint/s5.dll
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.pdb
+/home/smi/homeworks/s5/obj/Debug/net8.0/s5.genruntimeconfig.cache
+/home/smi/homeworks/s5/obj/Debug/net8.0/ref/s5.dll

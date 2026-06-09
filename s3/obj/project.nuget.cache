@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "FgmvpgiKV2NyMIEMMKpljcKnm6tnicZkNi6RNQgCrxHhzBrPNI1gew5kKBPqZYJG2MmTgjMWh6nSZcZyBlFb7w==",
+  "success": true,
+  "projectFilePath": "/home/smi/homeworks/s3/s3.csproj",
+  "expectedPackageFiles": [
+    "/home/smi/.nuget/packages/microsoft.data.sqlite/10.0.8/microsoft.data.sqlite.10.0.8.nupkg.sha512",
+    "/home/smi/.nuget/packages/microsoft.data.sqlite.core/10.0.8/microsoft.data.sqlite.core.10.0.8.nupkg.sha512",
+    "/home/smi/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/2.1.11/sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512",
+    "/home/smi/.nuget/packages/sqlitepclraw.core/2.1.11/sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "/home/smi/.nuget/packages/sqlitepclraw.lib.e_sqlite3/2.1.11/sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512",
+    "/home/smi/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.11/sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512",
+    "/home/smi/.nuget/packages/system.memory/4.5.3/system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": []
+}
